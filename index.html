@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Meyer</title>
+<meta name="description" content="Sergio Meyer, founder van GeeGee Gaming en GeeGee Gaming Cases. Gaming-events en draagbare gaming cases uit Rotterdam.">
+<link rel="canonical" href="https://sergio.geegee-gaming.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://sergio.geegee-gaming.com/">
+<meta property="og:title" content="Sergio Meyer · GeeGee Gaming">
+<meta property="og:description" content="Founder GeeGee Gaming &amp; GeeGee Gaming Cases. Gaming-events en premium gaming cases uit Rotterdam.">
+<meta property="og:image" content="https://sergio.geegee-gaming.com/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14143a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,600&family=Barlow+Condensed:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: assured, quiet luxury; a founder's card, not a flyer.
+   IDEA: the case itself: dark night lid with the hex screen, opening onto a light silver tray.
+   PICTURE: the GeeGee G/O icon field (styleguide 2026) glowing behind the portrait; the event photo; the EDGE case floating on silver.
+   COLOUR and TYPE: GeeGee indigo #14143a, blue #4971b7, ice #76cfe5; cases in silver #eef0f4, ink #0d0f16, blue #1767ac. Barlow Condensed italic + Barlow.
+   LAYOUT: one 640px column, full-bleed bands: dark profile, dark gaming, light cases, dark contact. */
+:root{color-scheme:dark;--night:#14143a;--night2:#1b1d4f;--deep:#0e0e2a;--blue:#4971b7;--ice:#76cfe5;--ink:#eef0fb;--mute:#a9add6;--line:rgba(118,207,229,.18);
+--silver:#eef0f4;--silver2:#e2e5ec;--cink:#0d0f16;--cmute:#5a6072;--cblue:#1767ac;--cline:rgba(13,15,22,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(5vw,20px)}
+.who{min-width:0}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-style:italic;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,7vw,44px)}
+p{margin:0}
+.logo{display:block;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font:600 16px Barlow,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.btn svg{width:19px;height:19px;flex:none}
+.b-ice{background:var(--ice);color:var(--deep)}
+.b-ghost{border-color:rgba(238,240,251,.28);color:var(--ink);background:rgba(255,255,255,.04)}
+.b-ink{background:var(--cink);color:#fff}
+.b-line{border-color:var(--cline);color:var(--cink);background:#fff}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 50% 0%,var(--night2),var(--night) 55%,var(--deep));padding:clamp(56px,10vw,96px) 0 56px;overflow:hidden;text-align:center}
+.pat{position:absolute;inset:-4% -10%;transform:rotate(-4deg);pointer-events:none;-webkit-mask:radial-gradient(55% 60% at 50% 35%,#000 0,rgba(0,0,0,.5) 50%,transparent 85%);mask:radial-gradient(55% 60% at 50% 35%,#000 0,rgba(0,0,0,.5) 50%,transparent 85%)}
+.pat i{position:absolute;inset:0;background:linear-gradient(100deg,#1767ac 10%,#4971b7 35%,#2f308d 60%,#1b2d52 85%);-webkit-mask:url(img/pattern.png) center top/720px auto repeat;mask:url(img/pattern.png) center top/720px auto repeat;opacity:.2}
+@media(max-width:600px){.pat i{-webkit-mask-size:520px auto;mask-size:520px auto}}
+footer{position:relative;overflow:hidden}
+.fpat{position:absolute;inset:auto 0 0;height:120px;background:linear-gradient(90deg,#1767ac,#2f308d 50%,#1b2d52);-webkit-mask:url(img/pattern.png) center top/560px auto repeat-x;mask:url(img/pattern.png) center top/560px auto repeat-x;opacity:.1;pointer-events:none}
+footer>*:not(.fpat){position:relative}
+.hero .wrap{position:relative}
+.avatar{width:128px;height:128px;margin:0 auto 26px;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,var(--ice),var(--blue),var(--night2),var(--ice));box-shadow:0 20px 60px -10px rgba(73,113,183,.55)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--night)}
+.hero h1{font-size:clamp(44px,11vw,64px);font-weight:700;letter-spacing:-.01em}
+.hero h1 span{display:block;font-weight:500;color:var(--mute);font-size:.5em;margin-top:10px;font-style:normal;font-family:Barlow,sans-serif;letter-spacing:0}
+.loc{display:inline-flex;align-items:center;gap:6px;margin-top:14px;color:var(--mute);font-size:15px}
+.loc svg{width:15px;height:15px}
+.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:30px auto 0;max-width:460px}
+.actions .btn{padding:0 10px;flex-direction:column;gap:4px;min-height:72px;border-radius:18px;font-size:14px}
+.brands{display:flex;justify-content:center;align-items:center;gap:28px;margin-top:38px;padding-top:28px;border-top:1px solid var(--line)}
+.brands a{display:block;opacity:.85;transition:opacity .2s}
+.brands a:hover{opacity:1}
+.lk-cases{display:flex;flex-direction:column;align-items:stretch;gap:5px;width:max-content}
+.lk-cases b{display:block;background:currentColor;text-align:center;font:700 10px/1.6 Barlow,sans-serif;letter-spacing:.42em;padding-left:.42em}
+.lk-cases b i{font-style:normal;color:var(--bgc,var(--night))}
+
+/* sections */
+.sec{padding:clamp(64px,11vw,104px) 0}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}
+.site{font-size:14px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:10px 0}
+.site svg{width:14px;height:14px}
+.lede{font-size:17px;margin-top:18px;max-width:58ch}
+.gaming{background:var(--night);border-top:1px solid var(--line)}
+.gaming .site{color:var(--ice)}
+.gaming .lede{color:#cfd2ee}
+.photo{margin:36px calc(-1 * max(5vw,20px)) 0;position:relative}
+.photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,20,58,.85));pointer-events:none}
+.photo figcaption{position:absolute;left:max(5vw,20px);bottom:16px;z-index:1;font-size:14px;color:#dfe2f7}
+@media(min-width:680px){.photo{margin:40px 0 0}.photo img{border-radius:22px}.photo::after{border-radius:22px}}
+.deckwrap{margin-top:34px}
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gc{--c:var(--ice);position:relative;overflow:hidden;border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;color:var(--ink);font:inherit;cursor:pointer;
+background:radial-gradient(120% 70% at 100% 0%,color-mix(in srgb,var(--c) 28%,transparent),transparent 60%),linear-gradient(165deg,#1f2160,#15153d 70%);border:1px solid color-mix(in srgb,var(--c) 30%,transparent);transition:transform .25s,border-color .25s}
+.deck .gc{min-height:220px;padding-top:58px;justify-content:flex-start}
+.deck .gc:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 70%,transparent)}
+.deck .gc p{position:relative;display:block;font-size:13px;line-height:1.4;color:#c4c8ea;margin-top:8px}
+.gc.c2{--c:#4971b7}.gc.c3{--c:#994d9e}
+.gc .wm{position:absolute;right:-22%;top:-12%;width:80%;aspect-ratio:117/138;height:auto;color:var(--c);opacity:.16;transform:rotate(-8deg);pointer-events:none}
+.gc .lb{position:absolute;top:14px;left:14px;font:700 italic 14px "Barlow Condensed",sans-serif;color:var(--c);display:flex;align-items:center;gap:6px}
+.gc .lb::before{content:"";width:14px;height:2px;background:currentColor;border-radius:2px}
+.gc h3{position:relative;font-size:clamp(16px,4.2vw,22px);font-weight:700;line-height:1.04;-webkit-hyphens:auto;hyphens:auto}
+.gc .plus{position:absolute;right:10px;top:10px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c);font:600 18px/1 Barlow,sans-serif}
+.pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px}
+.pop[hidden]{display:none}
+.pop .bg{position:absolute;inset:0;background:rgba(8,8,26,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fd .25s ease}
+.pop .gc{width:min(440px,100%);min-height:min(480px,80vh);padding:28px 26px 30px;cursor:default;box-shadow:0 30px 80px -20px rgba(0,0,0,.7);animation:pp .35s cubic-bezier(.2,.9,.3,1.15)}
+.pop .gc .wm{width:62%;right:-12%;top:-8%}
+.pop .gc .lb{top:26px;left:26px;font-size:16px}
+.pop .gc h3{font-size:clamp(34px,9vw,44px)}
+.pop .gc p{position:relative;color:#c9cdee;font-size:17px;margin-top:14px}
+.pop .gc .btn{position:relative;margin-top:24px;align-self:flex-start}
+.pop .gc .plus{display:none}
+@media(max-width:520px){.deck .gc .plus{width:20px;height:20px;font-size:14px;right:8px;top:12px}.deck .gc .lb{max-width:calc(100% - 30px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}.deck .gc .lb::before{display:none}.deck .gc{padding:44px 11px 14px;min-height:0}.deck .gc .lb{left:12px;font-size:13px}}
+.pop .x{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(14,14,42,.6);color:var(--ink);font:400 24px/1 Barlow,sans-serif;cursor:pointer}
+@keyframes pp{from{opacity:0;transform:scale(.86) translateY(16px)}}
+@keyframes fd{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){.pop .bg,.pop .gc{animation:none}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.socials{display:flex;gap:10px;margin-top:26px}
+.socials a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink);transition:background .2s}
+.socials a:hover{background:rgba(118,207,229,.12)}
+.socials svg{width:19px;height:19px}
+
+/* cases: the light tray */
+.cases{background:linear-gradient(180deg,#f7f8fa,var(--silver) 40%,var(--silver2));color:var(--cink);--bgc:var(--silver)}
+.cases .logo{color:var(--cink)}
+.go{font-size:clamp(26px,6vw,32px);font-weight:600}
+.go span{display:block;margin-top:10px;font-size:clamp(44px,12.5vw,80px);font-weight:700;line-height:.92;letter-spacing:-.01em;background:linear-gradient(100deg,var(--cink) 30%,var(--cblue));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.cases .site{color:var(--cblue)}
+.cases .lede{color:#2c3140}
+.stage{position:relative;margin:30px 0 0;padding:8% 0 4%}
+.stage::before{content:"";position:absolute;left:8%;right:8%;bottom:4%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(13,15,22,.32),transparent);filter:blur(6px)}
+.stage img{position:relative;width:100%;height:auto}
+.stage .tag{position:absolute;top:0;right:0;font:600 13px Barlow,sans-serif;color:var(--cmute);text-align:right;line-height:1.35}
+.stage .tag b{display:block;font:700 italic 26px "Barlow Condensed",sans-serif;color:var(--cink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--cline);margin-top:18px}
+.facts div{padding:18px 10px 18px 0}
+.facts div+div{padding-left:14px;border-left:1px solid var(--cline)}
+.facts b{display:block;font:700 italic clamp(20px,5vw,26px)/1.1 "Barlow Condensed",sans-serif}
+.facts span{font-size:13px;color:var(--cmute)}
+.models{margin-top:34px}
+.models h3{font-size:24px;margin-bottom:14px}
+.mrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:560px){.mrow{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mc{--c:#1767ac;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:124px;padding:11px 12px 13px;border-radius:14px;text-decoration:none;color:#fff;
+background:radial-gradient(120% 75% at 100% 0%,color-mix(in srgb,var(--c) 38%,transparent),transparent 62%),linear-gradient(165deg,#1d2029,#0d0f16 72%);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);box-shadow:0 14px 30px -22px rgba(13,15,22,.7);transition:transform .25s,border-color .25s}
+.mc:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--c) 80%,transparent)}
+.mc.t{--c:#4c8fd6}
+.mc .wm{position:absolute;right:-16%;top:-8%;width:58%;aspect-ratio:117/138;height:auto;color:var(--c);opacity:.22;transform:rotate(-8deg);pointer-events:none}
+.mc .lb{position:relative;font:700 italic 13px/1.2 "Barlow Condensed",sans-serif;color:color-mix(in srgb,var(--c) 60%,#fff)}
+.mc .sz{position:relative;margin-top:auto;font:700 italic clamp(26px,6vw,32px)/.9 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--c) 70%,#fff)}
+.mc .sz small{font-size:.45em;-webkit-text-stroke:0;color:color-mix(in srgb,var(--c) 60%,#fff);margin-left:3px}
+.mc b{position:relative;display:block;margin-top:5px;font:700 italic clamp(17px,4.4vw,21px)/1.02 "Barlow Condensed",sans-serif}
+.lang{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,4vw);z-index:5;display:flex;padding:3px;border-radius:999px;background:rgba(14,14,42,.55);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.lang button{min-width:44px;min-height:36px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 14px Barlow,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ice);color:var(--deep)}
+.cases .socials a{border-color:var(--cline);color:var(--cink)}
+.cases .socials a:hover{background:#fff}
+
+/* fold strips */
+.sec.fold{padding:clamp(18px,3vw,26px) 0}
+.sec.open{padding:clamp(22px,3vw,30px) 0 clamp(56px,8vw,88px)}
+.strip{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"logo tg tg" "st st st";align-items:center;gap:12px 16px;cursor:pointer;padding:6px 0;border-radius:16px}
+.strip:focus-visible{outline:2px solid var(--ice);outline-offset:6px}
+.strip .sl{grid-area:logo;width:auto;height:44px}
+.clogo{display:block;aspect-ratio:1000/417;background:currentColor;-webkit-mask:url(img/cases-logo.png) center/contain no-repeat;mask:url(img/cases-logo.png) center/contain no-repeat}
+.strip .clogo.sl{height:48px;width:auto;color:var(--cink)}
+.strip .st{grid-area:st;display:flex;flex-direction:column;line-height:1.3}
+.strip .st b{font:700 italic 20px/1.1 "Barlow Condensed",sans-serif}
+.strip .st small{font-size:14px;opacity:.7;margin-top:3px}
+.strip .thumb{display:none}
+.tg{grid-area:tg;justify-self:end;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 8px 0 16px;border-radius:999px;border:1px solid var(--line);font:600 14px Barlow,sans-serif;white-space:nowrap;transition:background .2s}
+.tg i{width:28px;height:28px;border-radius:50%;background:var(--ice);position:relative;transition:transform .35s}
+.tg i::before,.tg i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;margin:-1px 0 0 -5.5px;background:var(--deep);border-radius:2px}
+.tg i::after{transform:rotate(90deg);transition:transform .35s}
+.strip[aria-expanded=true] .tg i::after{transform:rotate(0)}
+.strip:hover .tg{background:rgba(118,207,229,.1)}
+.t-c,.strip[aria-expanded=true] .t-o{display:none}.strip[aria-expanded=true] .t-c{display:inline}
+.cases .tg{border-color:var(--cline);background:#fff}.cases .tg i{background:var(--cink)}.cases .tg i::before,.cases .tg i::after{background:#fff}
+.cases .strip:hover .tg{background:#fff;border-color:var(--cblue)}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.3,.8,.2,1)}
+.more-in{overflow:hidden;opacity:0;transition:opacity .35s}
+.open .more{grid-template-rows:1fr}.open .more-in{opacity:1;transition-delay:.1s}
+.mhead{display:flex;justify-content:flex-end;margin-top:14px;border-top:1px solid var(--line);padding-top:8px}
+.cases .mhead{border-color:var(--cline)}
+.more h2{margin-top:10px}
+.split .photo{margin-top:36px}
+@media(min-width:600px){
+ .strip{grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"logo st thumb tg";gap:20px}
+ .strip .st{padding-left:20px;border-left:1px solid var(--line)}
+ .cases .strip .st{border-color:var(--cline)}
+ .strip .thumb{display:block;grid-area:thumb;width:84px;height:56px;object-fit:cover;border-radius:12px;transition:opacity .3s,transform .3s}
+ .cases .strip .thumb{object-fit:contain;background:#fff;border:1px solid var(--cline);padding:4px}
+ .strip[aria-expanded=true] .thumb{opacity:0;transform:scale(.9)}
+}
+@media(min-width:768px){.wrap{max-width:780px}}
+@media(min-width:1024px){
+ .wrap{max-width:1120px;padding:0 40px}
+ .strip .sl{height:52px}.strip .clogo.sl{height:56px}.strip .st b{font-size:24px}.strip .thumb{width:104px;height:68px}
+ .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;margin-top:10px}
+ .split .photo{margin:0}
+ .split .stage{margin:0}
+ .gaming .deck{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+ .gaming .deck .gc{min-height:200px}
+ .gaming .deckwrap{margin-top:48px}
+ .cases .facts{margin-top:30px}
+ .split .go span{font-size:clamp(48px,5.4vw,68px)}
+ .models{margin-top:44px}
+ /* hero on laptop */
+ .hero{text-align:left;padding:72px 0 40px}
+ .hgrid{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,420px);gap:36px;align-items:center}
+ .hgrid .avatar{margin:0;width:148px;height:148px}
+ .hgrid .actions{margin:0;max-width:none}
+ .brands{justify-content:flex-start;margin-top:40px;padding-top:24px}
+}
+@media(min-width:1024px) and (max-width:1180px){.hgrid{grid-template-columns:auto minmax(0,1fr)}.hgrid .actions{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.more,.more-in,.tg i,.tg i::after,.strip .thumb{transition:none}}
+
+/* contact */
+.qbtn{position:absolute;top:max(14px,env(safe-area-inset-top));left:max(14px,4vw);z-index:5;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px 0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(14,14,42,.55);color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.qbtn svg{width:20px;height:20px;color:var(--ice)}
+.qbox{position:relative;width:min(400px,100%);max-height:calc(100dvh - 32px);overflow:auto;border-radius:28px;padding:30px 24px 24px;text-align:center;background:linear-gradient(170deg,var(--night2),var(--night) 60%);border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(0,0,0,.7);animation:pp .35s cubic-bezier(.2,.9,.3,1.15)}
+.qbox .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(14,14,42,.6);color:var(--ink);font:400 24px/1 Barlow,sans-serif;cursor:pointer}
+.qav{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;border:2px solid var(--ice);object-fit:cover}
+.qbox h3{font-size:28px}
+.qsub{color:var(--mute);font-size:14px;margin-top:4px}
+.qr{margin:20px auto 0;width:min(260px,72vw);aspect-ratio:1;background:#fff;border-radius:20px;padding:14px;display:grid;place-items:center}
+.qr svg{width:100%;height:100%;display:block}
+.qurl{margin-top:12px;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.qact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.qact .btn{padding:0 12px;font-size:15px}
+@media(prefers-reduced-motion:reduce){.qbox{animation:none}}
+
+.contact .csplit{max-width:680px;margin:0 auto}
+.kbar{all:unset;box-sizing:border-box;width:100%;margin-top:22px;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 18px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(73,113,183,.18),rgba(14,14,42,.4));cursor:pointer;transition:border-color .2s,background .2s}
+.kbar:hover{border-color:var(--ice)}
+.kbar:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.kbar>span:first-child{flex:1;min-width:0}
+.kbar b{display:block;font:700 italic 19px/1.15 "Barlow Condensed",sans-serif}
+.kbar small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.kgo{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--ice);color:var(--deep);font:600 14px Barlow,sans-serif;white-space:nowrap}
+@media(max-width:420px){.kbar{flex-wrap:wrap}.kgo{width:100%;justify-content:center}}
+.fpop{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px}
+.fpop[hidden]{display:none}
+.fpop .bg{position:absolute;inset:0;background:rgba(8,8,26,.75);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fd .25s ease}
+.fbox{position:relative;width:min(620px,100%);max-height:calc(100dvh - 32px);overflow:auto;border-radius:24px;animation:pp .35s cubic-bezier(.2,.9,.3,1.15);box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+.fbox .form{margin:0}
+.fbox .x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(14,14,42,.6);color:var(--ink);font:400 24px/1 Barlow,sans-serif;cursor:pointer}
+.fbox h3{padding-right:44px}
+.thx{display:inline-block;margin-bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(118,207,229,.14);color:var(--ice);font-size:14px;font-weight:500}
+.thx[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.fpop .bg,.fbox{animation:none}}
+
+.contact{background:var(--deep);border-top:1px solid var(--line)}
+.rows{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(6px,1.5vw,10px)}
+.rows a{display:grid;place-items:center;width:100%;aspect-ratio:1;max-height:64px;min-height:44px;border-radius:clamp(12px,3vw,16px);border:1px solid var(--line);background:rgba(73,113,183,.12);color:var(--ice);text-decoration:none;transition:background .2s,color .2s,transform .2s,border-color .2s}
+.rows a:hover,.rows a.on{background:var(--ice);color:var(--deep);border-color:var(--ice);transform:translateY(-2px)}
+.rows .ic{display:grid;place-items:center}
+.rows .ic svg{width:22px;height:22px}
+.rows .ar,.rows .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cinfo{margin-top:12px;min-height:68px;border-radius:16px;border:1px solid var(--line);background:rgba(14,14,42,.5);display:flex;align-items:center;padding:0 16px}
+.cinfo .hint{color:var(--mute);font-size:14px}
+.cinfo a{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 18px;align-items:center;gap:12px;padding:12px 0;text-decoration:none;animation:ci .25s ease}
+.cinfo small{display:block;color:var(--mute);font-size:13px}
+.cinfo strong{font-weight:500;font-size:17px;overflow-wrap:anywhere}
+.cinfo svg{width:18px;height:18px;color:var(--ice)}
+@keyframes ci{from{opacity:0;transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){.cinfo a{animation:none}.rows a{transition:none}}
+.save{margin-top:26px;width:100%}
+.note{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
+.form{margin-top:clamp(56px,9vw,80px);padding:clamp(24px,5vw,36px);border-radius:24px;background:linear-gradient(160deg,var(--night2),var(--night));border:1px solid var(--line)}
+.form h3{font-size:32px}
+.form>p{color:var(--mute);margin-top:8px}
+.fg{display:grid;gap:14px;margin-top:24px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+label em{font-style:normal;color:var(--mute);font-weight:400}
+input,select,textarea{width:100%;font:16px Barlow,sans-serif;color:var(--ink);background:rgba(14,14,42,.6);border:1px solid rgba(169,173,214,.3);border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(169,173,214,.3);cursor:pointer;font-size:15px;font-weight:500}
+.chips input:checked+span{background:var(--ice);border-color:var(--ice);color:var(--deep)}
+.chips input:focus-visible+span{outline:2px solid var(--ice);outline-offset:3px}
+.send{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.send .btn{flex:1 1 180px}
+.msg{font-size:14px;color:var(--ice);min-height:1.4em}
+.err{color:#ffb4c0}
+footer{padding:36px 0 48px;color:var(--mute);font-size:13px;text-align:center;background:var(--deep)}
+footer .logo{width:34px;margin:0 auto 12px;color:var(--mute)}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn,.mc{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="gg-full" viewBox="67.75 48.25 332.00 138.75"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 229.855469 107.703125 L 221.359375 107.703125 L 221.359375 101.457031 L 236.851562 101.457031 L 236.851562 121.195312 C 235.683594 121.734375 233.601562 122.265625 230.605469 122.785156 C 227.605469 123.308594 224.878906 123.566406 222.421875 123.566406 C 215.800781 123.566406 211.210938 122.027344 208.652344 118.945312 C 206.089844 115.867188 204.8125 110.679688 204.8125 103.394531 C 204.8125 96.441406 206.320312 91.339844 209.339844 88.09375 C 212.355469 84.84375 217.136719 83.222656 223.671875 83.222656 C 226.128906 83.222656 228.324219 83.273438 230.261719 83.378906 C 232.199219 83.484375 233.683594 83.640625 234.726562 83.847656 L 234.726562 90.402344 C 233.226562 90.277344 231.5 90.175781 229.542969 90.09375 C 227.585938 90.007812 225.628906 89.96875 223.671875 89.96875 C 219.382812 89.96875 216.460938 90.945312 214.898438 92.902344 C 213.335938 94.859375 212.554688 98.359375 212.554688 103.394531 C 212.554688 105.808594 212.691406 107.808594 212.960938 109.390625 C 213.230469 110.972656 213.636719 112.261719 214.179688 113.261719 C 214.886719 114.511719 215.894531 115.40625 217.207031 115.949219 C 218.519531 116.492188 220.464844 116.761719 223.046875 116.761719 C 223.921875 116.761719 224.941406 116.695312 226.109375 116.574219 C 227.273438 116.449219 228.523438 116.28125 229.855469 116.074219 Z M 229.855469 107.703125 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 255.398438 97.835938 C 252.859375 97.835938 251.097656 98.335938 250.121094 99.335938 C 249.140625 100.335938 248.652344 102.144531 248.652344 104.769531 L 261.707031 104.769531 L 261.707031 103.457031 C 261.664062 101.332031 261.183594 99.867188 260.269531 99.054688 C 259.351562 98.242188 257.730469 97.835938 255.398438 97.835938 M 267.015625 115.449219 L 267.015625 121.320312 C 265.972656 121.945312 264.339844 122.476562 262.113281 122.910156 C 259.882812 123.351562 257.5625 123.566406 255.148438 123.566406 C 250.234375 123.566406 246.707031 122.320312 244.5625 119.820312 C 242.417969 117.320312 241.347656 113.199219 241.347656 107.453125 C 241.347656 101.917969 242.46875 97.878906 244.71875 95.339844 C 246.96875 92.796875 250.527344 91.527344 255.398438 91.527344 C 260.101562 91.527344 263.433594 92.507812 265.390625 94.464844 C 267.347656 96.421875 268.324219 99.773438 268.324219 104.519531 C 268.324219 105.394531 268.304688 106.195312 268.265625 106.921875 C 268.222656 107.652344 268.140625 108.664062 268.015625 109.953125 L 248.652344 109.953125 C 248.695312 112.535156 249.265625 114.34375 250.371094 115.386719 C 251.472656 116.425781 253.441406 116.945312 256.273438 116.945312 C 258.144531 116.945312 260.082031 116.800781 262.082031 116.511719 C 264.078125 116.21875 265.722656 115.867188 267.015625 115.449219 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 286.5625 97.835938 C 284.023438 97.835938 282.261719 98.335938 281.285156 99.335938 C 280.308594 100.335938 279.816406 102.144531 279.816406 104.769531 L 292.871094 104.769531 L 292.871094 103.457031 C 292.828125 101.332031 292.347656 99.867188 291.433594 99.054688 C 290.515625 98.242188 288.894531 97.835938 286.5625 97.835938 M 298.179688 115.449219 L 298.179688 121.320312 C 297.136719 121.945312 295.503906 122.476562 293.277344 122.910156 C 291.046875 123.351562 288.726562 123.566406 286.3125 123.566406 C 281.398438 123.566406 277.871094 122.320312 275.726562 119.820312 C 273.582031 117.320312 272.511719 113.199219 272.511719 107.453125 C 272.511719 101.917969 273.632812 97.878906 275.882812 95.339844 C 278.132812 92.796875 281.691406 91.527344 286.5625 91.527344 C 291.265625 91.527344 294.597656 92.507812 296.554688 94.464844 C 298.511719 96.421875 299.492188 99.773438 299.492188 104.519531 C 299.492188 105.394531 299.46875 106.195312 299.429688 106.921875 C 299.386719 107.652344 299.304688 108.664062 299.179688 109.953125 L 279.816406 109.953125 C 279.859375 112.535156 280.433594 114.34375 281.535156 115.386719 C 282.636719 116.425781 284.605469 116.945312 287.4375 116.945312 C 289.3125 116.945312 291.246094 116.800781 293.246094 116.511719 C 295.246094 116.21875 296.886719 115.867188 298.179688 115.449219 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 328.84375 107.703125 L 320.351562 107.703125 L 320.351562 101.457031 L 335.839844 101.457031 L 335.839844 121.195312 C 334.671875 121.734375 332.589844 122.265625 329.59375 122.785156 C 326.59375 123.308594 323.867188 123.566406 321.410156 123.566406 C 314.789062 123.566406 310.199219 122.027344 307.640625 118.945312 C 305.078125 115.867188 303.800781 110.679688 303.800781 103.394531 C 303.800781 96.441406 305.308594 91.339844 308.328125 88.09375 C 311.347656 84.84375 316.125 83.222656 322.660156 83.222656 C 325.117188 83.222656 327.3125 83.273438 329.25 83.378906 C 331.1875 83.484375 332.675781 83.640625 333.714844 83.847656 L 333.714844 90.402344 C 332.21875 90.277344 330.488281 90.175781 328.53125 90.09375 C 326.574219 90.007812 324.617188 89.96875 322.660156 89.96875 C 318.371094 89.96875 315.449219 90.945312 313.886719 92.902344 C 312.324219 94.859375 311.542969 98.359375 311.542969 103.394531 C 311.542969 105.808594 311.679688 107.808594 311.949219 109.390625 C 312.21875 110.972656 312.625 112.261719 313.167969 113.261719 C 313.875 114.511719 314.886719 115.40625 316.195312 115.949219 C 317.507812 116.492188 319.453125 116.761719 322.035156 116.761719 C 322.910156 116.761719 323.929688 116.695312 325.097656 116.574219 C 326.261719 116.449219 327.511719 116.28125 328.84375 116.074219 Z M 328.84375 107.703125 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 354.386719 97.835938 C 351.847656 97.835938 350.089844 98.335938 349.109375 99.335938 C 348.132812 100.335938 347.640625 102.144531 347.640625 104.769531 L 360.695312 104.769531 L 360.695312 103.457031 C 360.652344 101.332031 360.175781 99.867188 359.257812 99.054688 C 358.34375 98.242188 356.71875 97.835938 354.386719 97.835938 M 366.003906 115.449219 L 366.003906 121.320312 C 364.960938 121.945312 363.328125 122.476562 361.101562 122.910156 C 358.875 123.351562 356.550781 123.566406 354.136719 123.566406 C 349.222656 123.566406 345.695312 122.320312 343.550781 119.820312 C 341.40625 117.320312 340.335938 113.199219 340.335938 107.453125 C 340.335938 101.917969 341.460938 97.878906 343.707031 95.339844 C 345.957031 92.796875 349.515625 91.527344 354.386719 91.527344 C 359.09375 91.527344 362.421875 92.507812 364.378906 94.464844 C 366.335938 96.421875 367.316406 99.773438 367.316406 104.519531 C 367.316406 105.394531 367.292969 106.195312 367.253906 106.921875 C 367.210938 107.652344 367.128906 108.664062 367.003906 109.953125 L 347.640625 109.953125 C 347.683594 112.535156 348.257812 114.34375 349.359375 115.386719 C 350.460938 116.425781 352.429688 116.945312 355.261719 116.945312 C 357.136719 116.945312 359.070312 116.800781 361.070312 116.511719 C 363.070312 116.21875 364.710938 115.867188 366.003906 115.449219 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 385.550781 97.835938 C 383.011719 97.835938 381.253906 98.335938 380.273438 99.335938 C 379.296875 100.335938 378.804688 102.144531 378.804688 104.769531 L 391.859375 104.769531 L 391.859375 103.457031 C 391.816406 101.332031 391.339844 99.867188 390.421875 99.054688 C 389.507812 98.242188 387.882812 97.835938 385.550781 97.835938 M 397.167969 115.449219 L 397.167969 121.320312 C 396.128906 121.945312 394.492188 122.476562 392.265625 122.910156 C 390.039062 123.351562 387.714844 123.566406 385.300781 123.566406 C 380.386719 123.566406 376.859375 122.320312 374.714844 119.820312 C 372.570312 117.320312 371.5 113.199219 371.5 107.453125 C 371.5 101.917969 372.625 97.878906 374.871094 95.339844 C 377.121094 92.796875 380.679688 91.527344 385.550781 91.527344 C 390.257812 91.527344 393.585938 92.507812 395.546875 94.464844 C 397.5 96.421875 398.480469 99.773438 398.480469 104.519531 C 398.480469 105.394531 398.457031 106.195312 398.417969 106.921875 C 398.375 107.652344 398.292969 108.664062 398.167969 109.953125 L 378.804688 109.953125 C 378.847656 112.535156 379.421875 114.34375 380.523438 115.386719 C 381.625 116.425781 383.59375 116.945312 386.425781 116.945312 C 388.300781 116.945312 390.238281 116.800781 392.234375 116.511719 C 394.234375 116.21875 395.878906 115.867188 397.167969 115.449219 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 219.859375 148.730469 L 215.835938 148.730469 L 215.835938 145.773438 L 223.175781 145.773438 L 223.175781 155.125 C 222.621094 155.382812 221.636719 155.636719 220.214844 155.882812 C 218.792969 156.128906 217.5 156.25 216.335938 156.25 C 213.199219 156.25 211.023438 155.523438 209.808594 154.0625 C 208.59375 152.601562 207.988281 150.144531 207.988281 146.691406 C 207.988281 143.394531 208.703125 140.976562 210.132812 139.4375 C 211.566406 137.898438 213.832031 137.125 216.929688 137.125 C 218.09375 137.125 219.132812 137.152344 220.050781 137.199219 C 220.96875 137.25 221.675781 137.324219 222.167969 137.421875 L 222.167969 140.53125 C 221.457031 140.472656 220.640625 140.421875 219.710938 140.382812 C 218.785156 140.34375 217.855469 140.324219 216.929688 140.324219 C 214.894531 140.324219 213.507812 140.789062 212.769531 141.714844 C 212.027344 142.644531 211.660156 144.300781 211.660156 146.691406 C 211.660156 147.835938 211.722656 148.78125 211.851562 149.53125 C 211.980469 150.28125 212.171875 150.894531 212.429688 151.367188 C 212.765625 151.960938 213.242188 152.382812 213.863281 152.640625 C 214.488281 152.898438 215.410156 153.023438 216.632812 153.023438 C 217.046875 153.023438 217.53125 152.996094 218.082031 152.9375 C 218.636719 152.878906 219.226562 152.796875 219.859375 152.699219 Z M 219.859375 148.730469 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 251.535156 140.828125 C 251.320312 141.578125 251.078125 142.367188 250.8125 143.195312 C 250.546875 144.023438 250.292969 144.792969 250.054688 145.503906 L 248.753906 149.265625 L 254.347656 149.265625 L 253.046875 145.503906 C 252.828125 144.875 252.582031 144.140625 252.308594 143.300781 C 252.03125 142.460938 251.773438 141.636719 251.535156 140.828125 M 246.414062 155.984375 L 242.683594 155.984375 L 249.789062 137.421875 L 253.460938 137.421875 L 260.449219 155.984375 L 256.71875 155.984375 L 255.386719 152.195312 L 247.71875 152.195312 Z M 246.414062 155.984375 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 298.757812 137.421875 L 298.757812 155.984375 L 295.410156 155.984375 L 295.410156 143.109375 L 291.175781 152.34375 L 288.246094 152.34375 L 284.042969 143.078125 L 284.042969 155.984375 L 280.699219 155.984375 L 280.699219 137.421875 L 285.078125 137.421875 L 289.785156 147.992188 L 294.523438 137.421875 Z M 298.757812 137.421875 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 324.214844 155.984375 L 320.664062 155.984375 L 320.664062 137.421875 L 324.214844 137.421875 Z M 324.214844 155.984375 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 361.726562 137.421875 L 361.726562 155.984375 L 358.261719 155.984375 L 349.46875 143.402344 L 349.46875 155.984375 L 346.125 155.984375 L 346.125 137.421875 L 349.585938 137.421875 L 358.410156 150.300781 L 358.410156 137.421875 Z M 361.726562 137.421875 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 394.792969 148.730469 L 390.769531 148.730469 L 390.769531 145.773438 L 398.109375 145.773438 L 398.109375 155.125 C 397.558594 155.382812 396.570312 155.636719 395.148438 155.882812 C 393.726562 156.128906 392.433594 156.25 391.269531 156.25 C 388.132812 156.25 385.957031 155.523438 384.742188 154.0625 C 383.527344 152.601562 382.921875 150.144531 382.921875 146.691406 C 382.921875 143.394531 383.636719 140.976562 385.066406 139.4375 C 386.5 137.898438 388.765625 137.125 391.863281 137.125 C 393.027344 137.125 394.066406 137.152344 394.984375 137.199219 C 395.902344 137.25 396.609375 137.324219 397.101562 137.421875 L 397.101562 140.53125 C 396.394531 140.472656 395.574219 140.421875 394.644531 140.382812 C 393.71875 140.34375 392.789062 140.324219 391.863281 140.324219 C 389.832031 140.324219 388.445312 140.789062 387.703125 141.714844 C 386.960938 142.644531 386.59375 144.300781 386.59375 146.691406 C 386.59375 147.835938 386.65625 148.78125 386.785156 149.53125 C 386.914062 150.28125 387.105469 150.894531 387.363281 151.367188 C 387.699219 151.960938 388.175781 152.382812 388.796875 152.640625 C 389.421875 152.898438 390.34375 153.023438 391.566406 153.023438 C 391.980469 153.023438 392.464844 152.996094 393.015625 152.9375 C 393.570312 152.878906 394.164062 152.796875 394.792969 152.699219 Z M 394.792969 148.730469 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 137.191406 118.945312 L 162.894531 133.15625 L 162.894531 151.550781 C 162.894531 154.667969 161.433594 157.492188 158.957031 159.300781 L 158.957031 167.855469 C 158.957031 169.40625 158.789062 170.921875 158.480469 172.390625 C 160.421875 171.894531 162.324219 171.136719 164.121094 170.082031 C 170.773438 166.183594 174.742188 159.257812 174.742188 151.550781 L 174.742188 126.167969 L 147.75 111.246094 Z M 137.191406 118.945312 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 120.910156 130.820312 L 119.109375 132.625 L 141.367188 145.015625 L 141.367188 155.917969 L 107.207031 136.773438 C 104.171875 135.074219 102.285156 131.855469 102.285156 128.375 L 102.285156 85.4375 L 95.1875 81.625 C 93.675781 80.777344 92.050781 80.355469 90.4375 80.34375 L 90.4375 128.375 C 90.4375 136.136719 94.644531 143.316406 101.414062 147.113281 L 140.183594 168.839844 C 139.363281 170.332031 138.152344 171.605469 136.609375 172.511719 C 133.628906 174.257812 130.046875 174.289062 127.035156 172.601562 L 96.484375 155.480469 C 86.785156 150.046875 80.761719 139.765625 80.761719 128.648438 L 80.761719 83.542969 C 80.761719 80.089844 82.542969 76.984375 85.523438 75.234375 C 88.503906 73.488281 92.082031 73.457031 95.1875 75.195312 L 154.460938 106.351562 L 165.101562 98.589844 L 103.507812 66.1875 C 103.503906 66.199219 103.496094 66.207031 103.488281 66.21875 C 103.382812 66.167969 103.316406 66.097656 103.226562 66.039062 L 103.507812 66.1875 C 104.328125 64.722656 105.527344 63.472656 107.046875 62.582031 C 110.027344 60.835938 113.605469 60.804688 116.714844 62.542969 L 173.605469 92.386719 L 184.246094 84.625 L 122.414062 52.152344 C 115.6875 48.386719 107.707031 48.464844 101.058594 52.359375 C 97.078125 54.691406 94.078125 58.113281 92.296875 62.132812 C 92.359375 62.140625 92.417969 62.15625 92.480469 62.160156 C 92.351562 62.191406 92.269531 62.195312 92.296875 62.132812 C 87.933594 61.734375 83.496094 62.6875 79.53125 65.011719 C 72.882812 68.910156 68.914062 75.835938 68.914062 83.542969 L 68.914062 128.648438 C 68.914062 144.046875 77.257812 158.289062 90.691406 165.816406 L 121.242188 182.9375 C 124.542969 184.789062 128.144531 185.710938 131.746094 185.710938 C 135.480469 185.710938 139.214844 184.71875 142.597656 182.734375 C 149.246094 178.839844 153.21875 171.910156 153.21875 164.203125 L 153.21875 138.050781 L 129.277344 124.71875 Z M 120.910156 130.820312 "/></symbol>
+<symbol id="gg-mark" viewBox="61.75 51.25 117.50 138.50"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 131.058594 121.84375 L 156.757812 136.054688 L 156.757812 154.449219 C 156.757812 157.566406 155.300781 160.390625 152.824219 162.195312 L 152.824219 170.753906 C 152.824219 172.304688 152.65625 173.820312 152.34375 175.289062 C 154.289062 174.792969 156.191406 174.035156 157.988281 172.980469 C 164.636719 169.082031 168.609375 162.15625 168.609375 154.449219 L 168.609375 129.066406 L 141.617188 114.140625 Z M 131.058594 121.84375 "/>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 114.777344 133.71875 L 112.976562 135.519531 L 135.234375 147.914062 L 135.234375 158.816406 L 101.074219 139.671875 C 98.039062 137.972656 96.152344 134.753906 96.152344 131.273438 L 96.152344 88.335938 L 89.054688 84.523438 C 87.539062 83.671875 85.914062 83.253906 84.304688 83.242188 L 84.304688 131.273438 C 84.304688 139.035156 88.511719 146.214844 95.28125 150.007812 L 134.050781 171.738281 C 133.230469 173.230469 132.019531 174.503906 130.472656 175.40625 C 127.492188 177.15625 123.914062 177.1875 120.898438 175.5 L 90.347656 158.378906 C 80.652344 152.945312 74.628906 142.664062 74.628906 131.546875 L 74.628906 86.441406 C 74.628906 82.984375 76.40625 79.878906 79.390625 78.132812 C 82.367188 76.386719 85.945312 76.351562 89.054688 78.09375 L 148.328125 109.25 L 158.964844 101.488281 L 97.375 69.085938 C 97.367188 69.09375 97.359375 69.105469 97.355469 69.113281 C 97.25 69.066406 97.179688 68.996094 97.09375 68.9375 L 97.375 69.085938 C 98.195312 67.621094 99.394531 66.371094 100.914062 65.480469 C 103.894531 63.734375 107.472656 63.703125 110.578125 65.441406 L 167.46875 95.285156 L 178.113281 87.523438 L 116.277344 55.050781 C 109.554688 51.285156 101.570312 51.363281 94.921875 55.257812 C 90.945312 57.585938 87.945312 61.011719 86.164062 65.03125 C 86.222656 65.035156 86.285156 65.050781 86.347656 65.058594 C 86.21875 65.089844 86.136719 65.09375 86.164062 65.03125 C 81.800781 64.632812 77.363281 65.585938 73.398438 67.910156 C 66.75 71.804688 62.777344 78.734375 62.777344 86.441406 L 62.777344 131.546875 C 62.777344 146.945312 71.125 161.1875 84.554688 168.714844 L 115.105469 185.835938 C 118.40625 187.6875 122.011719 188.609375 125.613281 188.609375 C 129.347656 188.609375 133.078125 187.617188 136.464844 185.632812 C 143.113281 181.738281 147.082031 174.808594 147.082031 167.101562 L 147.082031 140.949219 L 123.140625 127.617188 Z M 114.777344 133.71875 "/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2m4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.2a3.5 3.5 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></g></symbol><symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 16 16 8M9 8h7v7"/></symbol>
+<symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6" height="6" rx="1"/><rect x="14.5" y="3.5" width="6" height="6" rx="1"/><rect x="3.5" y="14.5" width="6" height="6" rx="1"/><path d="M14.5 14.5h2.5v2.5M20.5 14.5v.01M14.5 20.5h.01M17.5 18v2.5h3V18"/></g></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></g></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></g></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.7 4 3.9v3.2a7.2 7.2 0 0 1-4-1.3v6.4A6 6 0 1 1 10.4 9.3v3.3a2.8 2.8 0 1 0 3 2.8V3z"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4M3 9h3v12H3zm6 0h2.9v1.7A3.4 3.4 0 0 1 15 8.8c3.2 0 3.8 2.1 3.8 4.8V21h-3v-6.5c0-1.6 0-3.5-2.1-3.5s-2.5 1.7-2.5 3.4V21H9z"/></symbol>
+</defs></svg>
+
+<header class="hero">
+  <button class="qbtn" type="button" id="qbtn" aria-label="QR"><svg aria-hidden="true"><use href="#i-qr"/></svg><span id="qbtn-t">Deel</span></button>
+  <div class="lang" role="group" aria-label="Taal / Language"><button type="button" data-lang="nl" aria-pressed="true">NL</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  <div class="pat" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <div class="hgrid">
+    <div class="avatar"><img src="img/avatar.jpg" alt="Sergio Meyer" width="512" height="512"></div>
+    <div class="who">
+    <h1>Sergio Meyer<span>Founder GeeGee Gaming &amp; GeeGee Gaming Cases</span></h1>
+    <div class="loc"><svg><use href="#i-pin"/></svg>Rotterdam, Nederland</div>
+    </div>
+    <div class="actions">
+      <a class="btn b-ice" href="tel:+31612122000"><svg><use href="#i-phone"/></svg>Bellen</a>
+      <a class="btn b-ghost" href="https://wa.me/31612122000"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="btn b-ghost" type="button" data-vcard><svg><use href="#i-card"/></svg>Opslaan</button>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec gaming fold" id="gaming">
+  <div class="wrap">
+    <button class="strip" type="button" aria-expanded="false" aria-controls="gaming-more">
+      <svg class="logo sl" width="132" height="55" role="img" aria-label="GeeGee Gaming"><use href="#gg-full"/></svg>
+      <span class="st"><b>Toernooien, events &amp; jongerenprogramma's</b><small>Gaming-beleving op locatie</small></span>
+      <img class="thumb" src="img/event.jpg" alt="" width="1600" height="1067" loading="lazy">
+      <span class="tg"><span class="t-o">Bekijk meer</span><span class="t-c">Minder</span><i aria-hidden="true"></i></span>
+    </button>
+    <div class="more" id="gaming-more" inert><div class="more-in">
+      <div class="mhead"><a class="site" href="https://geegee-gaming.com">geegee-gaming.com<svg><use href="#i-out"/></svg></a></div>
+      <div class="split">
+        <div class="copy">
+          <h2>De plek waar gaming, beleving en impact samenkomen.</h2>
+    <p class="lede">GeeGee Gaming organiseert toernooien, gaming-activiteiten en brand activations op locatie. Wij regelen het complete gaming-setup: consoles, schermen en begeleiding. Jij en je gasten hoeven alleen de controller op te pakken.</p>
+        </div>
+        <figure class="photo">
+      <img src="img/event.jpg" alt="Spelers aan een rij GeeGee-cases tijdens een EA FC-toernooi" width="1600" height="1067" loading="lazy">
+      <figcaption>EA FC-toernooi met GeeGee-cases</figcaption>
+    </figure>
+      </div>
+      <div class="deckwrap">
+      <div class="deck" id="deck">
+        <button type="button" class="gc c1" aria-haspopup="dialog"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">Gaming</span><h3>Toernooien</h3><p>EA FC en meer, van een avond met vrienden tot een volledig toernooi met bracket.</p><span class="plus" aria-hidden="true">+</span></button>
+        <button type="button" class="gc c2" aria-haspopup="dialog"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">Beleving</span><h3>Events &amp; brand activations</h3><p>Een gaming-zone op je beurs, festival of bedrijfsfeest, opgebouwd in jouw stijl.</p><span class="plus" aria-hidden="true">+</span></button>
+        <button type="button" class="gc c3" aria-haspopup="dialog"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">Impact</span><h3>Jongeren&shy;programma's</h3><p>Gamen en bewegen samen, met partners in Rotterdam en Schiedam.</p><span class="plus" aria-hidden="true">+</span></button>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn b-ice" href="https://wa.me/31612122000?text=Hoi%20Sergio%2C%20ik%20wil%20graag%20een%20GeeGee%20event%20boeken.">Boek een event</a>
+      <a class="btn b-ghost" href="https://geegee-gaming.com">Naar de website</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/geegeegaming/" aria-label="Instagram GeeGee Gaming"><svg><use href="#i-ig"/></svg></a>
+      <a href="https://www.tiktok.com/@geegeegaming" aria-label="TikTok GeeGee Gaming"><svg><use href="#i-tt"/></svg></a>
+    </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec cases fold" id="cases">
+  <div class="wrap">
+    <button class="strip" type="button" aria-expanded="false" aria-controls="cases-more">
+      <span class="clogo sl" role="img" aria-label="GeeGee Gaming Cases"></span>
+      <span class="st"><b>Premium gaming on the go</b><small>EDGE 24″ · TITAN 27″</small></span>
+      <img class="thumb" src="img/case-edge.webp" alt="" width="1290" height="1279" loading="lazy">
+      <span class="tg"><span class="t-o">Bekijk meer</span><span class="t-c">Minder</span><i aria-hidden="true"></i></span>
+    </button>
+    <div class="more" id="cases-more" inert><div class="more-in">
+      <div class="mhead"><a class="site" href="https://geegee-cases.com">geegee-cases.com<svg><use href="#i-out"/></svg></a></div>
+      <div class="split">
+        <div class="copy">
+          <h2 class="go">Premium gaming on the go.<span>YOUR SETUP.<br>ANYWHERE.</span></h2>
+    <p class="lede">Draagbare aluminium gaming cases voor PlayStation 5, Xbox en Nintendo Switch, met ingebouwd scherm en vaste plekken voor je controllers. Gemaakt in Den Haag, voor events, vakantieparken, campings en onderweg.</p>
+          <div class="facts">
+      <div><b>Aluminium</b><span>stevige behuizing</span></div>
+      <div><b>Den Haag</b><span>Nederlands gemaakt</span></div>
+      <div><b>24″ &amp; 27″</b><span>ingebouwd scherm</span></div>
+    </div>
+        </div>
+        <div class="stage">
+      <div class="tag"><b>EDGE</b>voor PS5</div>
+      <img src="img/case-edge.webp" alt="GeeGee EDGE case, opengeklapt met PS5 en twee controllers" width="1290" height="1279" loading="lazy">
+    </div>
+      </div>
+      <div class="models">
+      <h3>De lineup</h3>
+      <div class="mrow">
+        <a class="mc " href="https://geegee-cases.com"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">PlayStation 5</span><span class="sz">24<small>inch</small></span><b>EDGE</b></a>
+        <a class="mc " href="https://geegee-cases.com"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">Xbox Series S</span><span class="sz">24<small>inch</small></span><b>EDGE S</b></a>
+        <a class="mc t" href="https://geegee-cases.com"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">PlayStation 5</span><span class="sz">27<small>inch</small></span><b>TITAN PS5</b></a>
+        <a class="mc t" href="https://geegee-cases.com"><svg class="wm" aria-hidden="true"><use href="#gg-mark"/></svg><span class="lb">Switch en Switch 2</span><span class="sz">27<small>inch</small></span><b>TITAN Switch</b></a>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn b-ink" href="https://geegee-cases.com">Bekijk de cases</a>
+      <a class="btn b-line" href="https://wa.me/31612122000?text=Hoi%20Sergio%2C%20ik%20heb%20een%20vraag%20over%20de%20GeeGee%20cases.">Stel een vraag</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/geegeecases/" aria-label="Instagram GeeGee Cases"><svg><use href="#i-ig"/></svg></a>
+    </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="csplit"><div>
+    <h2 class="rv">Contact</h2>
+    <ul class="rows rv">
+      <li><a href="tel:+31612122000"><span class="ic"><svg><use href="#i-phone"/></svg></span><span class="tx"><small>Bellen</small><strong>+31 6 12122000</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="https://wa.me/31612122000"><span class="ic"><svg><use href="#i-wa"/></svg></span><span class="tx"><small>WhatsApp</small><strong>+31 6 12122000</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="mailto:sergio@geegee-gaming.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><span class="tx"><small>E-mail</small><strong>sergio@geegee-gaming.com</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/sergio-meyer-a633037/"><span class="ic"><svg><use href="#i-in"/></svg></span><span class="tx"><small>LinkedIn</small><strong>Sergio Meyer</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="https://www.instagram.com/geegeegaming/"><span class="ic"><svg><use href="#i-ig"/></svg></span><span class="tx"><small>Instagram</small><strong>@geegeegaming</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="https://www.instagram.com/geegeecases/"><span class="ic"><svg><use href="#i-ig"/></svg></span><span class="tx"><small>Instagram</small><strong>@geegeecases</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@geegeegaming"><span class="ic"><svg><use href="#i-tt"/></svg></span><span class="tx"><small>TikTok</small><strong>@geegeegaming</strong></span><svg class="ar"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+    <div class="cinfo rv" id="cinfo" aria-live="polite"><span class="hint"></span></div>
+    <button class="btn b-ice save rv" type="button" data-vcard><svg><use href="#i-card"/></svg>Contact opslaan</button>
+    <p class="note">Slaat Sergio op in je telefoon, met nummer, e-mail en websites.</p>
+    <button class="kbar rv" type="button" id="kbar"><span><b>Laten we in contact blijven.</b><small>Laat je gegevens achter, dan neem ik contact met je op.</small></span><span class="kgo">Gegevens achterlaten</span></button>
+
+    </div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="fpop qpop" id="qpop" hidden role="dialog" aria-modal="true" aria-labelledby="q-t"><div class="bg" data-qclose></div><div class="qbox"><button class="x" type="button" data-qclose aria-label="Sluiten">×</button>
+  <img class="qav" src="img/avatar.jpg" alt="" width="512" height="512"><h3 id="q-t">Sergio Meyer</h3><p class="qsub" id="q-sub"></p>
+  <div class="qr" id="qr" role="img" aria-label="QR"></div><p class="qurl" id="q-url"></p>
+  <div class="qact"><button class="btn b-ice" type="button" id="q-share"><svg><use href="#i-share"/></svg><span></span></button><button class="btn b-ghost" type="button" id="q-copy"><svg><use href="#i-copy"/></svg><span></span></button></div>
+</div></div>
+<div class="fpop" id="fpop" hidden role="dialog" aria-modal="true" aria-labelledby="fpop-t"><div class="bg" data-fclose></div><div class="fbox"><button class="x" type="button" data-fclose aria-label="Sluiten">×</button>
+    <form class="form" id="form" novalidate>
+      <p class="thx" id="thx" hidden>Bedankt voor het opslaan! Laat je ook je eigen gegevens achter?</p>
+      <h3 id="fpop-t">Laten we in contact blijven.</h3>
+      <p>Laat je gegevens achter, dan neem ik contact met je op.</p>
+      <div class="fg">
+        <div><label for="f-name">Naam</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="two">
+          <div><label for="f-tel">Mobiel / WhatsApp</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <div><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div><label>Interesse <em>(optioneel)</em></label>
+          <div class="chips" role="group" aria-label="Interesse">
+            <label><input type="radio" name="interest" value="Een event boeken"><span>Een event boeken</span></label>
+            <label><input type="radio" name="interest" value="Gaming cases"><span>Gaming cases</span></label>
+            <label><input type="radio" name="interest" value="Samenwerking"><span>Samenwerking</span></label>
+            <label><input type="radio" name="interest" value="Iets anders"><span>Iets anders</span></label>
+          </div>
+        </div>
+        <div class="two">
+          <div><label for="f-co">Bedrijf <em>(optioneel)</em></label><input id="f-co" name="company" autocomplete="organization"></div>
+          <div><label for="f-role">Functie <em>(optioneel)</em></label><input id="f-role" name="role" autocomplete="organization-title"></div>
+        </div>
+        <div><label for="f-note">Bericht <em>(optioneel)</em></label><textarea id="f-note" name="note"></textarea></div>
+        <p class="msg" id="msg" aria-live="polite"></p>
+        <div class="send">
+          <button class="btn b-ice" type="submit" data-via="wa"><svg><use href="#i-wa"/></svg>Verstuur via WhatsApp</button>
+          <button class="btn b-ghost" type="submit" data-via="mail"><svg><use href="#i-mail"/></svg>Verstuur per e-mail</button>
+        </div>
+      </div>
+    </form>
+</div></div>
+<div class="pop" id="pop" hidden role="dialog" aria-modal="true" aria-labelledby="pop-t"><div class="bg" data-close></div><article class="gc" id="pop-c"></article></div>
+
+<footer>
+  <div class="fpat" aria-hidden="true"></div>
+  <svg class="logo" width="34" height="40" aria-hidden="true"><use href="#gg-mark"/></svg>
+  © 2026 GeeGee Gaming · Rotterdam
+</footer>
+
+<script src="js/qrcode.js"></script>
+<script>
+{
+  const D={"Rotterdam, Nederland": "Rotterdam, the Netherlands", "Bellen": "Call", "Opslaan": "Save", "De plek waar gaming, beleving en impact samenkomen.": "Where gaming, experience and impact come together.", "GeeGee Gaming organiseert toernooien, gaming-activiteiten en brand activations op locatie. Wij regelen het complete gaming-setup: consoles, schermen en begeleiding. Jij en je gasten hoeven alleen de controller op te pakken.": "GeeGee Gaming runs tournaments, gaming activities and brand activations on location. We take care of the complete gaming setup: consoles, screens and hosting. You and your guests only need to pick up a controller.", "EA FC-toernooi met GeeGee-cases": "EA FC tournament with GeeGee cases", "Beleving": "Experience", "Toernooien": "Tourna­ments", "EA FC en meer, van een avond met vrienden tot een volledig toernooi met bracket.": "EA FC and more, from a night with friends to a full tournament with brackets.", "Een gaming-zone op je beurs, festival of bedrijfsfeest, opgebouwd in jouw stijl.": "A gaming zone at your trade show, festival or company party, built in your style.", "Jongeren­programma's": "Youth programs", "Gamen en bewegen samen, met partners in Rotterdam en Schiedam.": "Gaming and moving together, with partners in Rotterdam and Schiedam.", "Boek een event": "Book an event", "Naar de website": "Visit the website", "Draagbare aluminium gaming cases voor PlayStation 5, Xbox en Nintendo Switch, met ingebouwd scherm en vaste plekken voor je controllers. Gemaakt in Den Haag, voor events, vakantieparken, campings en onderweg.": "Portable aluminium gaming cases for PlayStation 5, Xbox and Nintendo Switch, with a built-in screen and dedicated spots for your controllers. Made in The Hague, for events, holiday parks, campsites and on the road.", "voor PS5": "for PS5", "stevige behuizing": "sturdy housing", "Den Haag": "The Hague", "Nederlands gemaakt": "made in the Netherlands", "ingebouwd scherm": "built-in screen", "De lineup": "The lineup", "Switch en Switch 2": "Switch and Switch 2", "Bekijk de cases": "View the cases", "Stel een vraag": "Ask a question", "E-mail": "Email", "Contact opslaan": "Save contact", "Slaat Sergio op in je telefoon, met nummer, e-mail en websites.": "Saves Sergio to your phone, with number, email and websites.", "Laten we in contact blijven.": "Let's stay in touch.", "Laat je gegevens achter, dan neem ik contact met je op.": "Leave your details and I'll get back to you.", "Naam": "Name", "Mobiel / WhatsApp": "Mobile / WhatsApp", "Interesse": "Interest", "(optioneel)": "(optional)", "Een event boeken": "Booking an event", "Samenwerking": "Partnership", "Iets anders": "Something else", "Bedrijf": "Company", "Functie": "Role", "Bericht": "Message", "Verstuur via WhatsApp": "Send via WhatsApp", "Verstuur per e-mail": "Send by email", "Spelers aan een rij GeeGee-cases tijdens een EA FC-toernooi": "Players at a row of GeeGee cases during an EA FC tournament", "GeeGee EDGE case, opengeklapt met PS5 en twee controllers": "GeeGee EDGE case, opened with a PS5 and two controllers", "https://wa.me/31612122000?text=Hoi%20Sergio%2C%20ik%20wil%20graag%20een%20GeeGee%20event%20boeken.": "https://wa.me/31612122000?text=Hi%20Sergio%2C%20I%27d%20like%20to%20book%20a%20GeeGee%20event.", "https://wa.me/31612122000?text=Hoi%20Sergio%2C%20ik%20heb%20een%20vraag%20over%20de%20GeeGee%20cases.": "https://wa.me/31612122000?text=Hi%20Sergio%2C%20I%20have%20a%20question%20about%20the%20GeeGee%20cases.", "Toernooien, events & jongerenprogramma's": "Tournaments, events & youth programs", "Gaming-beleving op locatie": "Gaming experiences on location", "Bekijk meer": "Show more", "Minder": "Show less", "Gegevens achterlaten": "Leave your details", "Bedankt voor het opslaan! Laat je ook je eigen gegevens achter?": "Thanks for saving my contact! Would you like to leave yours too?", "Sluiten": "Close"};
+  const S={"nl": {"err": "Vul je naam, mobiele nummer en een geldig e-mailadres in.", "okwa": "WhatsApp wordt geopend met je bericht. Druk daar op verzenden.", "okmail": "Je e-mailprogramma wordt geopend met je bericht. Druk daar op verzenden.", "intro": "Hoi Sergio, ik wil graag in contact blijven.", "Naam": "Naam", "Mobiel": "Mobiel", "E-mail": "E-mail", "Interesse": "Interesse", "Bedrijf": "Bedrijf", "Functie": "Functie", "Bericht": "Bericht", "subj": "Contact via visitekaartje: ", "ask": "Vraag het aan", "int": "Hoi Sergio, ik heb interesse in: ", "close": "Sluiten", "hh": "Beweeg over een icoon om de gegevens te zien.", "ht": "Tik op een icoon om de gegevens te zien.", "open": "Openen", "qb": "Deel", "qsub": "Scan om mijn kaart te openen", "qshare": "Deel link", "qcopy": "Kopieer link", "qcopied": "Gekopieerd", "qtitle": "Sergio Meyer · GeeGee Gaming"}, "en": {"err": "Please enter your name, mobile number and a valid email address.", "okwa": "WhatsApp is opening with your message. Tap send there.", "okmail": "Your email app is opening with your message. Press send there.", "intro": "Hi Sergio, I'd like to stay in touch.", "Naam": "Name", "Mobiel": "Mobile", "E-mail": "Email", "Interesse": "Interest", "Bedrijf": "Company", "Functie": "Role", "Bericht": "Message", "subj": "Contact via business card: ", "ask": "Ask about it", "int": "Hi Sergio, I'm interested in: ", "close": "Close", "hh": "Hover over an icon to see the details.", "ht": "Tap an icon to see the details.", "open": "Open", "qb": "Share", "qsub": "Scan to open my card", "qshare": "Share link", "qcopy": "Copy link", "qcopied": "Copied", "qtitle": "Sergio Meyer · GeeGee Gaming"}};
+  let L='nl'; const tr=k=>S[L][k]||k; const tv=v=>L==='en'&&D[v]?D[v]:v;
+  const PHONE='+31612122000', WA='31612122000', MAIL='sergio@geegee-gaming.com';
+  const vcard=['BEGIN:VCARD','VERSION:3.0','N:Meyer;Sergio;;;','FN:Sergio Meyer','ORG:GeeGee Gaming','TITLE:Founder GeeGee Gaming & GeeGee Gaming Cases',
+    'TEL;TYPE=CELL,VOICE:'+PHONE,'EMAIL;TYPE=WORK:'+MAIL,'URL:https://geegee-cases.com','ADR;TYPE=WORK:;;;Rotterdam;;;Nederland',
+    'X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/sergio-meyer-a633037/','X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/geegeegaming/','END:VCARD'].join('\r\n');
+  for(const b of document.querySelectorAll('[data-vcard]')) b.addEventListener('click',()=>{
+    try{
+      const url=URL.createObjectURL(new Blob([vcard],{type:'text/vcard'}));
+      const a=document.createElement('a');a.href=url;a.download='Sergio-Meyer.vcf';document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),4000);
+    }catch(e){}
+  });
+
+  const form=document.getElementById('form'), msg=document.getElementById('msg');
+  let via='wa';
+  for(const b of form.querySelectorAll('[data-via]')) b.addEventListener('click',()=>{via=b.dataset.via});
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=new FormData(form), name=(d.get('name')||'').trim(), tel=(d.get('tel')||'').trim(), mail=(d.get('email')||'').trim();
+    msg.classList.remove('err');
+    if(!name||!tel||!/^\S+@\S+\.\S+$/.test(mail)){msg.classList.add('err');msg.textContent=tr('err');return}
+    const lines=[tr('intro'),'',tr('Naam')+': '+name,tr('Mobiel')+': '+tel,tr('E-mail')+': '+mail];
+    for(const [k,l] of [['interest','Interesse'],['company','Bedrijf'],['role','Functie'],['note','Bericht']]){let v=(d.get(k)||'').trim();if(k==='interest')v=tv(v);if(v)lines.push(tr(l)+': '+v)}
+    const text=lines.join('\n');
+    const href=via==='wa'?'https://wa.me/'+WA+'?text='+encodeURIComponent(text):'mailto:'+MAIL+'?subject='+encodeURIComponent(tr('subj')+name)+'&body='+encodeURIComponent(text);
+    const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+    msg.textContent=tr(via==='wa'?'okwa':'okmail');
+  });
+
+  const pop=document.getElementById('pop'), pc=document.getElementById('pop-c'); let last=null;
+  const close=()=>{pop.hidden=true;document.body.style.overflow='';last&&last.focus()};
+  for(const c of document.querySelectorAll('#deck .gc')) c.addEventListener('click',()=>{
+    last=c; pc.className=c.className;
+    pc.innerHTML='<button class="x" type="button" aria-label="'+tr('close')+'" data-close>×</button>'+c.querySelector('.wm').outerHTML+c.querySelector('.lb').outerHTML+
+      '<h3 id="pop-t">'+c.querySelector('h3').innerHTML+'</h3><p>'+c.querySelector('p').innerHTML+'</p>'+
+      '<a class="btn b-ice" href="https://wa.me/31612122000?text='+encodeURIComponent(tr('int')+c.querySelector('h3').textContent.replace(/\u00ad/g,''))+'">'+tr('ask')+'</a>';
+    pop.hidden=false; document.body.style.overflow='hidden'; pc.querySelector('.x').focus();
+  });
+  pop.addEventListener('click',e=>{if(e.target.closest('[data-close]'))close()});
+  document.addEventListener('keydown',e=>{if(!pop.hidden&&e.key==='Escape')close()});
+  const nodes=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,svg')?2:(D[n.nodeValue.trim()]?1:2)});let n;while(n=w.nextNode())nodes.push([n,n.nodeValue])}
+  const attrs=[];for(const el of document.querySelectorAll('[alt],[aria-label],a[href]'))for(const a of ['alt','aria-label','href']){const v=el.getAttribute(a);if(v&&D[v])attrs.push([el,a,v])}
+  const setLang=l=>{L=l;document.documentElement.lang=l;
+    for(const [n,o] of nodes){const k=o.trim();n.nodeValue=l==='en'?o.replace(k,D[k]):o}
+    for(const [el,a,o] of attrs)el.setAttribute(a,l==='en'?D[o]:o);
+    for(const b of document.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===l));
+    msg.textContent='';try{localStorage.setItem('gg-lang',l)}catch(e){}};
+  for(const b of document.querySelectorAll('[data-lang]'))b.addEventListener('click',()=>setLang(b.dataset.lang));
+  {let s=null;try{s=localStorage.getItem('gg-lang')}catch(e){}const nav=(navigator.language||'nl').toLowerCase();setLang(s||(nav.startsWith('nl')?'nl':'en'))}
+
+  const setOpen=(sec,open)=>{const b=sec.querySelector('.strip'),m=sec.querySelector('.more');b.setAttribute('aria-expanded',String(open));sec.classList.toggle('open',open);sec.classList.toggle('fold',!open);if(open)m.removeAttribute('inert');else m.setAttribute('inert','')};
+  for(const sec of document.querySelectorAll('.sec .strip')) sec.addEventListener('click',()=>{const s=sec.closest('.sec');const o=!s.classList.contains('open');setOpen(s,o);if(!o)s.scrollIntoView({block:'nearest',behavior:'smooth'})});
+  for(const a of document.querySelectorAll('a[href="#gaming"],a[href="#cases"]')) a.addEventListener('click',()=>setOpen(document.querySelector(a.getAttribute('href')),true));
+
+  const fine=matchMedia('(hover:hover) and (pointer:fine)'), ci=document.getElementById('cinfo'), links=[...document.querySelectorAll('.rows a')]; let act=null, armed=null;
+  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const show=a=>{act=a;for(const l of links)l.classList.toggle('on',l===a);
+    if(!a){ci.innerHTML='<span class="hint">'+tr(fine.matches?'hh':'ht')+'</span>';return}
+    const ext=/^https?:/.test(a.href);
+    ci.innerHTML='<a href="'+esc(a.href)+'"'+(ext?' target="_blank" rel="noopener"':'')+'><span><small>'+esc(a.querySelector('small').textContent)+'</small><strong>'+esc(a.querySelector('strong').textContent)+'</strong></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>'};
+  for(const a of links){
+    a.setAttribute('aria-label',a.querySelector('small').textContent+': '+a.querySelector('strong').textContent);
+    a.addEventListener('mouseenter',()=>{if(fine.matches)show(a)});
+    a.addEventListener('focus',()=>show(a));
+    a.addEventListener('click',e=>{if(!fine.matches&&armed!==a){e.preventDefault();armed=a;show(a)}});
+  }
+  for(const b of document.querySelectorAll('[data-lang]'))b.addEventListener('click',()=>{for(const a of links)a.setAttribute('aria-label',a.querySelector('small').textContent+': '+a.querySelector('strong').textContent);show(act)});
+  show(null);
+
+  const fpop=document.getElementById('fpop'), thx=document.getElementById('thx'); let fl=null;
+  const fopen=(fromSave)=>{fl=document.activeElement;thx.hidden=!fromSave;fpop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>(fine.matches?document.getElementById('f-name'):fpop.querySelector('.x')).focus({preventScroll:true}),60)};
+  const fclose=()=>{fpop.hidden=true;document.body.style.overflow='';fl&&fl.focus&&fl.focus()};
+  document.getElementById('kbar').addEventListener('click',()=>fopen(false));
+  fpop.addEventListener('click',e=>{if(e.target.closest('[data-fclose]'))fclose()});
+  document.addEventListener('keydown',e=>{if(!fpop.hidden&&e.key==='Escape')fclose()});
+  let pend=0, left=false;
+  const back=()=>{if(!pend)return;pend=0;left=false;setTimeout(()=>{if(fpop.hidden)fopen(true)},450)};
+  for(const b of document.querySelectorAll('[data-vcard]')) b.addEventListener('click',()=>{pend=Date.now();left=false});
+  document.addEventListener('visibilitychange',()=>{if(!pend)return;if(document.hidden)left=true;else if(left)back()});
+  addEventListener('blur',()=>{if(pend)left=true});
+  addEventListener('focus',()=>{if(pend&&left)back()});
+  for(const ev of ['pointerdown','keydown'])document.addEventListener(ev,e=>{if(pend&&Date.now()-pend>1500&&!e.target.closest('[data-vcard]'))back()},true);
+
+  const SITE=(document.querySelector('link[rel=canonical]')||{}).href||location.href.split('#')[0];
+  const qpop=document.getElementById('qpop'), qel=document.getElementById('qr'); let qf=null;
+  const qtext=()=>{document.getElementById('qbtn-t').textContent=tr('qb');document.getElementById('q-sub').textContent=tr('qsub');
+    document.querySelector('#q-share span').textContent=tr('qshare');document.querySelector('#q-copy span').textContent=tr('qcopy')};
+  const qopen=()=>{qf=document.activeElement;qtext();document.getElementById('q-url').textContent=SITE.replace(/^https?:\/\//,'').replace(/\/$/,'');
+    try{const q=qrcode(0,'M');q.addData(SITE);q.make();qel.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true})}catch(e){qel.textContent=SITE}
+    qpop.hidden=false;document.body.style.overflow='hidden';qpop.querySelector('.x').focus({preventScroll:true})};
+  const qclose=()=>{qpop.hidden=true;document.body.style.overflow='';qf&&qf.focus&&qf.focus()};
+  document.getElementById('qbtn').addEventListener('click',qopen);
+  qpop.addEventListener('click',e=>{if(e.target.closest('[data-qclose]'))qclose()});
+  document.addEventListener('keydown',e=>{if(!qpop.hidden&&e.key==='Escape')qclose()});
+  document.getElementById('q-share').addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:tr('qtitle'),url:SITE});return}}catch(e){if(e&&e.name==='AbortError')return}document.getElementById('q-copy').click()});
+  document.getElementById('q-copy').addEventListener('click',async e=>{const s=e.currentTarget.querySelector('span');try{await navigator.clipboard.writeText(SITE);s.textContent=tr('qcopied')}catch(err){s.textContent=SITE}setTimeout(()=>s.textContent=tr('qcopy'),2000)});
+  for(const b of document.querySelectorAll('[data-lang]'))b.addEventListener('click',qtext);
+  qtext();
+
+  const els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}},{rootMargin:'0px 0px -8% 0px'});
+    for(const el of els) io.observe(el);
+  } else for(const el of els) el.classList.add('in');
+}
+</script>
+</body>
+</html>
